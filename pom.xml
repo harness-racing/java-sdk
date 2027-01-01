@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.harnessracingapi</groupId>
+    <artifactId>harnessracingapi-java</artifactId>
+    <version>1.0.1</version>
+    <packaging>jar</packaging>
+
+    <name>Harness Racing API for Java</name>
+    <description>Java client for the Harness Racing API: trotting and pacing results, racecards, horses, drivers, trainers, speed figures, ratings, draw bias and racecourse statistics from more than 20 countries.</description>
+    <url>https://harnessracingapi.com</url>
+
+    <licenses>
+        <license>
+            <name>MIT License</name>
+            <url>https://opensource.org/licenses/MIT</url>
+        </license>
+    </licenses>
+    <organization>
+        <name>Harness Racing API</name>
+        <url>https://harnessracingapi.com</url>
+    </organization>
+    <developers>
+        <developer>
+            <name>Harness Racing API</name>
+            <organization>Harness Racing API</organization>
+            <organizationUrl>https://harnessracingapi.com</organizationUrl>
+        </developer>
+    </developers>
+    <scm>
+        <url>https://github.com/harness-racing/java-sdk</url>
+        <connection>scm:git:https://github.com/harness-racing/java-sdk.git</connection>
+        <developerConnection>scm:git:https://github.com/harness-racing/java-sdk.git</developerConnection>
+    </scm>
+    <issueManagement>
+        <system>GitHub</system>
+        <url>https://github.com/harness-racing/java-sdk/issues</url>
+    </issueManagement>
+
+    <properties>
+        <maven.compiler.release>11</maven.compiler.release>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <version>5.10.2</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.2.5</version>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-source-plugin</artifactId>
+                <version>3.3.0</version>
+                <executions><execution><id>attach-sources</id><goals><goal>jar-no-fork</goal></goals></execution></executions>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-javadoc-plugin</artifactId>
+                <version>3.6.3</version>
+                <configuration><doclint>none</doclint></configuration>
+                <executions><execution><id>attach-javadocs</id><goals><goal>jar</goal></goals></execution></executions>
+            </plugin>
+        </plugins>
+    </build>
+</project>
